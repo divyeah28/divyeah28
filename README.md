@@ -15,7 +15,7 @@ Python · JavaScript · SQL · HTML · CSS · Pandas · NumPy · Tableau · Exce
 
 🚀 Interests
 
-AI | Data Analytics | UI/UX | Product Development
+AI | Data Analytics | Product Development
 
 📫 Connect With Me
 
