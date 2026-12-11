@@ -1,16 +1,22 @@
-## Hi there 👋
+Hey, I'm Divya ! 👋
 
-<!--
-**divyeah28/divyeah28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE Undergraduate | Exploring AI, Data & Product Design
 
-Here are some ideas to get you started:
+I'm passionate about technology, creative problem-solving, and building projects that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Working On
+
+•⁠  ⁠Exploring AI and Data Analytics.
+•⁠  ⁠Building projects and improving my technical skills.
+
+🛠️ Tools & Technologies
+
+Python · JavaScript · SQL · HTML · CSS · Pandas · NumPy · Tableau · Excel · Git · VS Code
+
+🚀 Interests
+
+AI | Data Analytics | UI/UX | Product Development
+
+📫 Connect With Me
+
+•⁠  ⁠LinkedIn: "Divya Eslavath" (https://www.linkedin.com/in/divyaeslavath/)
